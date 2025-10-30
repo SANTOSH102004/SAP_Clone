@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAP ERP Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header id="header">
+        <div class="logo">
+            <img src="assets/logo.png" alt="SAP Logo" style="height: 40px;">
+        </div>
+        <nav class="top-nav">
+            <div class="search-bar">
+                <input type="text" id="global-search" placeholder="Search...">
+                <button id="search-btn">🔍</button>
+            </div>
+            <div class="nav-icons">
+                <button id="notifications-btn">🔔</button>
+                <div class="dropdown" id="notifications-dropdown">
+                    <p>No new notifications</p>
+                </div>
+                <button id="profile-btn">👤</button>
+                <div class="dropdown" id="profile-dropdown">
+                    <a href="#" onclick="loadModule('settings')">Settings</a>
+                    <a href="#" onclick="logout()">Logout</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <aside id="sidebar">
+            <ul>
+                <li><a href="#" onclick="loadModule('dashboard')">Dashboard</a></li>
+                <li><a href="#" onclick="loadModule('finance')">Finance</a></li>
+                <li><a href="#" onclick="loadModule('sales')">Sales</a></li>
+                <li><a href="#" onclick="loadModule('materials')">Materials</a></li>
+                <li><a href="#" onclick="loadModule('hr')">HR</a></li>
+                <li><a href="#" onclick="loadModule('logistics')">Logistics</a></li>
+                <li><a href="#" onclick="loadModule('procurement')">Procurement</a></li>
+                <li><a href="#" onclick="loadModule('analytics')">Analytics</a></li>
+                <li><a href="#" onclick="loadModule('manufacturing')">Manufacturing</a></li>
+                <li><a href="#" onclick="loadModule('settings')">Settings</a></li>
+                <li><a href="#" onclick="loadModule('system')">System</a></li>
+            </ul>
+        </aside>
+        <main id="main-content">
+            <div id="breadcrumbs"></div>
+            <div id="content"></div>
+        </main>
+    </div>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+    <script src="js/router.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

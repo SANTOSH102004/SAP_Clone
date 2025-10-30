@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Vendor A",
+        "contact": "vendorA@supply.com"
+    },
+    {
+        "id": 2,
+        "name": "Vendor B",
+        "contact": "vendorB@supply.com"
+    }
+]

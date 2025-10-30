@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "type": "Revenue",
+        "amount": 20000,
+        "date": "2023-01-01"
+    },
+    {
+        "id": 2,
+        "type": "Expense",
+        "amount": 5000,
+        "date": "2023-01-15"
+    }
+]

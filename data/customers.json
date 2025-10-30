@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "ABC Corp",
+        "email": "contact@abc.com"
+    },
+    {
+        "id": 2,
+        "name": "XYZ Ltd",
+        "email": "info@xyz.com"
+    }
+]

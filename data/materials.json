@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Steel",
+        "stock": 1000,
+        "unit": "kg"
+    },
+    {
+        "id": 2,
+        "name": "Plastic",
+        "stock": 500,
+        "unit": "kg"
+    }
+]

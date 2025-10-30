@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "customer": "ABC Corp",
+        "amount": 10000,
+        "status": "Paid"
+    },
+    {
+        "id": 2,
+        "customer": "XYZ Ltd",
+        "amount": 15000,
+        "status": "Pending"
+    }
+]

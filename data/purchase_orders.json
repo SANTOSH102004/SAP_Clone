@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "material": "Steel",
+        "quantity": 200,
+        "status": "Approved"
+    },
+    {
+        "id": 2,
+        "material": "Plastic",
+        "quantity": 100,
+        "status": "Pending"
+    }
+]
